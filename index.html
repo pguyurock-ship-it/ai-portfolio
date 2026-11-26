@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Юрий — AI/ML-разработчик</title>
+  <meta name="description" content="Портфолио Юрия: AI/ML-разработка — RAG-агенты, нейросети, FastAPI, 60 курсов по ML и продакшену, 3 полноцикловых проекта.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <strong>Юрий</strong>
+      <span class="role">AI/ML-разработчик · GPT Engineer</span>
+    </div>
+    <nav class="main-nav" id="main-nav">
+      <a href="#projects">Проекты</a>
+      <a href="#skills">Навыки</a>
+      <a href="#education">Обучение</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему" title="Переключить тему">☾</button>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>Разбираюсь в AI и делаю вещи, которые работают</h1>
+    <p class="hero-sub">
+      RAG-агенты и нейро-консультанты · нейросети на Keras / TensorFlow / PyTorch ·
+      сервисы на FastAPI и Django.
+    </p>
+    <div class="hero-links">
+      <a href="#projects" class="btn">Смотреть проекты</a>
+      <a href="#contacts" class="btn btn-ghost">Написать мне</a>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2 class="section-title">Проекты</h2>
+
+    <div class="grid cards">
+
+      <article class="card card-featured">
+        <span class="badge">Полный цикл: бэкенд + фронтенд</span>
+        <h3>Нейроэкзаменатор</h3>
+        <p class="card-desc">Многоагентная RAG-система: из учебных материалов (.txt, .pdf, .docx) генерирует экзаменационные вопросы и эталонные ответы (извлечение → чанкинг → эмбеддинги → FAISS → top-K → LLM), проводит экзамен в чате по WebSocket, оценивает ответы и собирает отчёты для преподавателя и студента. Агенты в промпте: Оркестратор, Экзаменатор, Вопросник, Аналитик, Генератор отчёта.</p>
+        <div class="card-stack">
+          <span class="chip">FastAPI</span>
+          <span class="chip">LangChain</span>
+          <span class="chip">FAISS</span>
+          <span class="chip">SQLite</span>
+          <span class="chip">Vanilla JS</span>
+          <span class="chip">WebSocket</span>
+        </div>       
+      </article>
+
+      <article class="card card-featured">
+        <span class="badge">Полный цикл: бэкенд + фронтенд</span>
+        <h3>AI-ассистент для оценки диалогов</h3>
+        <p class="card-desc">Веб-приложение анализа диалогов менеджеров с клиентами: аудио транскрибируется через Whisper, диалог приводится к структуре «Менеджер / Клиент», дальше — анализ через GPT по заданным промптам и отчёты. Векторная база FAISS для семантического поиска по диалогам.</p>
+        <div class="card-stack">
+          <span class="chip">Python</span>
+          <span class="chip">Whisper</span>
+          <span class="chip">GPT</span>
+          <span class="chip">FAISS</span>
+          <span class="chip">Веб-интерфейс</span>
+        </div>        
+      </article>
+
+      <article class="card card-featured">
+        <span class="badge">Полный цикл: ML + Инженерные расчеты</span>
+        <h3>Прогнозирование конструкции диодов на базе транзисторов n-p-n</h3>
+        <p class="card-desc">Проект прогнозирования варианта включения интегрального диода (5 типов) с помощью нейросети MLPClassifier. Модель обучается на параметрах пробивного напряжения, обратного тока и емкостей. После классификации выполняется инженерный расчет параметров реального диода: площади перехода, концентрации примесей, токов насыщения и построение ВАХ.</p>
+        <div class="card-stack">
+          <span class="chip">Python</span>
+          <span class="chip">NumPy</span>
+          <span class="chip">Pandas</span>
+          <span class="chip">Scikit-learn</span>
+          <span class="chip">Matplotlib</span></div>
+      </article>
+      
+
+      <article class="card">
+        <h3>RAG-агент технической поддержки</h3>
+        <p class="card-desc">Агент на RAG-архитектуре: база знаний + поиск по Faiss + ответ GPT.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">Faiss</span><span class="chip">RAG</span></div>       
+      </article>
+
+      <article class="card">
+        <h3>Нейро-консультант на базе знаний</h3>
+        <p class="card-desc">Диалоговый консультант, дообученный на собственной базе знаний.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">База знаний</span><span class="chip">GPT</span></div>       
+      </article>
+
+      <article class="card">
+        <h3>AI-агент продаж</h3>
+        <p class="card-desc">Автономный агент, ведущий цикл продажи без оператора.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">AI-агенты</span></div>        
+      </article>
+
+      <article class="card">
+        <h3>Tg-бот с GPT и меню</h3>
+        <p class="card-desc">Telegram-бот на GPT с многоуровневым меню.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">Telegram</span><span class="chip">GPT</span></div>       
+      </article>    
+
+      <article class="card">
+        <h3>Классификация вин: sklearn + Keras</h3>
+        <p class="card-desc">Классификация сортов вин по 13 параметрам с точностью на тесте &gt;94%.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span>      
+        <span class="chip">TensorFlow / Keras</span></div>
+        </article>
+
+      <article class="card">
+        <h3>CNN: классификация пассажиров автобуса</h3>
+        <p class="card-desc">Бинарная классификация «входит/выходит» по изображениям с точностью на валидации &gt;90%.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">PIL</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span>  
+        <span class="chip">TensorFlow / Keras</span></div>
+      </article>
+
+      <article class="card"> 
+        <h3>Нейросети: тексты, регрессия, временные ряды</h3> 
+        <p class="card-desc">Комплексная работа по трем направлениям: классификация отзывов о Tesla (85–90% точности), прогноз очков баскетбольных матчей (MAE ≤ 17) и прогноз стоимости акций Лукойла с использованием временных рядов.</p> 
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">Pandas</span>
+        <span class="chip">TensorFlow / Keras</span><span class="chip">Matplotlib</span>
+        </div> 
+      </article>
+
+      <article class="card">
+        <h3>Обучение нейрона с TensorBoard</h3>
+        <p class="card-desc">Генерация синтетических данных (100 выборок по 3 признака). Создание модели с одним нейроном и весами из нормального распределения (σ=0.3). Обучение с кастомной функцией потерь (модуль разности) через оптимизатор Adam. Визуализация процесса обучения в TensorBoard.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">TensorFlow / Keras</span>
+        <span class="chip">Matplotlib</span><span class="chip">TensorBoard</span></div>
+      </article>
+      
+      <article class="card">
+        <h3>Классификация MNIST: подбор гиперпараметров</h3>
+        <p class="card-desc">Эксперименты по классификации рукописных цифр (MNIST) с перебором 18 комбинаций гиперпараметров. Исследуется влияние learningRate [0.01, 0.001], размера скрытого слоя [128, 256, 512] и batchSize [32, 64, 128] на точность модели.</p>
+        <div class="card-stack"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">torchvision</span>
+        <span class="chip">Pandas</span><span class="chip">Matplotlib</span></div>
+      </article>
+    </div>
+
+    
+
+    
+  </section>
+
+  <section id="skills" class="section">
+    <h2 class="section-title">Навыки</h2>   
+
+    <div class="filter" id="skill-filter">
+      <button data-filter="all" class="active">Все</button>
+      <button data-filter="python">Python</button>
+      <button data-filter="data">Данные</button>
+      <button data-filter="ml">Классический ML</button>
+      <button data-filter="dl">Deep Learning</button>
+      <button data-filter="llm">LLM &amp; RAG</button>
+      <button data-filter="prod">Продакшен</button>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-block" data-cat="python">
+        <h3>Python</h3>
+        <ul>
+          <li>Синтаксис, типы, циклы, структуры <span class="lvl lvl-ok">знаю</span></li>
+          <li>Функции, модули, ООП <span class="lvl lvl-ok">знаю</span></li>
+          <li>Замыкания и декораторы <span class="lvl lvl-ok">знаю</span></li>
+          <li>Асинхронное программирование <span class="lvl lvl-ok">знаю</span></li>
+          <li>IDE, Cursor: настройка и разработка с AI <span class="lvl lvl-ok">знаю</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-block" data-cat="data">
+        <h3>Данные</h3>
+        <ul>
+          <li>Pandas: обработка и анализ <span class="lvl lvl-ok">знаю</span></li>
+          <li>NumPy, Matplotlib <span class="lvl lvl-ok">знаю</span></li>
+          <li>SQL: PostgreSQL, MS SQL <span class="lvl lvl-ok">знаю</span></li>
+          <li>SQL: Oracle <span class="lvl lvl-basic">в процессе изучения</span></li>
+          <li>Spark, Hadoop, HDFS <span class="lvl lvl-basic">в процессе изучения</span></li>
+          <li>PySpark, Hive, ClickHouse <span class="lvl lvl-basic">в процессе изучения</span></li>
+          <li>Kafka: потоковая обработка <span class="lvl lvl-basic">в процессе изучения</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-block" data-cat="ml">
+        <h3>Классический ML</h3>
+        <ul>
+          <li>Кластеризация, рекомендательные системы <span class="lvl lvl-ok">знаю</span></li>
+          <li>AutoML: изображения, таблицы, тексты, ряды <span class="lvl lvl-basic">в процессе изучения</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-block" data-cat="dl">
+        <h3>Deep Learning</h3>
+        <ul>
+          <li>Keras: Dense, CNN, тексты, временные ряды <span class="lvl lvl-ok">знаю</span></li>
+          <li>TensorFlow <span class="lvl lvl-ok">знаю</span></li>
+          <li>PyTorch <span class="lvl lvl-ok">знаю</span></li>
+          <li>CV: детекция, сегментация, OCR, OpenCV <span class="lvl lvl-basic">в процессе изучения</span></li>
+          <li>NLP: BERT, T5, NER, трансформеры, RNN/LSTM <span class="lvl lvl-basic">в процессе изучения</span></li>
+          <li>STT / TTS: распознавание и генерация речи <span class="lvl lvl-basic">в процессе изучения</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-block" data-cat="llm">
+        <h3>LLM &amp; RAG</h3>
+        <ul>
+          <li>Промт-инжиниринг: базовые и продвинутые техники <span class="lvl lvl-ok">знаю</span></li>
+          <li>Embeddings, базы знаний, диалог с GPT <span class="lvl lvl-ok">знаю</span></li>
+          <li>LangChain: алгоритм и сборка агентов <span class="lvl lvl-ok">знаю</span></li>
+          <li>GigaChat, локальные контурные модели <span class="lvl lvl-ok">знаю</span></li>
+          <li>Faiss: продвинутый поиск по векторам <span class="lvl lvl-ok">знаю</span></li>
+          <li>RAG-архитектура и 8 AI-агентов <span class="lvl lvl-ok">знаю</span></li>
+          <li>Транскрибация Whisper + анализ диалогов GPT <span class="lvl lvl-ok">знаю</span></li>
+          <li>WebSocket-чат экзамена, отчёты преподавателю/студенту <span class="lvl lvl-ok">знаю</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-block" data-cat="prod">
+        <h3>Продакшен</h3>
+        <ul>
+          <li>Django: веб-приложение <span class="lvl lvl-ok">знаю</span></li>
+          <li>FastAPI: веб-приложение и публикация <span class="lvl lvl-ok">знаю</span></li>
+          <li>Docker <span class="lvl lvl-ok">знаю</span></li>
+          <li>Linux, bash <span class="lvl lvl-basic">в процессе изучения (базовые команды)</span></li>
+          <li>AirFlow, MLFlow, MLOps <span class="lvl lvl-basic">в процессе изучения</span></li>
+          <li>Git, GitLab, Confluence, Jira <span class="lvl lvl-ok">знаю</span></li>
+          <li>CI/CD, Kubernetes <span class="lvl lvl-basic">в процессе изучения</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+<!-- ================= ОБУЧЕНИЕ ================= -->
+<section id="education" class="section">
+  <h2 class="section-title">Обучение</h2>
+
+  <!-- Кликабельные карточки курсов -->
+  <div class="edu-list edu-card-list">
+    <article class="edu-card" onclick="location.href='ai-ml-course.html';" role="button" tabindex="0" aria-label="Открыть список модулей курса AI/ML-разработчик">
+      <h3>AI/ML-разработчик</h3>      
+      <p class="edu-desc">Python и данные · Keras / TensorFlow / PyTorch · CV, NLP, STT/TTS · классический ML и рекомендательные системы · промт-инжиниринг, LangChain, GigaChat, RAG · Linux, Docker, FastAPI, SQL, Spark, AirFlow/MLFlow, Git, CI/CD, Kubernetes.</p>
+    </article>
+
+    <article class="edu-card" onclick="location.href='gpt-engineer-course.html';" role="button" tabindex="0" aria-label="Открыть список модулей пакета GPT Engineer | Программисты">
+      <h3>GPT Engineer | Программисты</h3>      
+      <p class="edu-desc">Синтаксис Python, декораторы, Pandas, IDE/Cursor · нейро-консультант и база знаний · Faiss · промтинг (база + продвинутый) · 8 AI-агентов (техподдержка-RAG, продажи, рекрутинг, контент, оценка, анализ коммуникаций) · Tg-бот с меню · Django · FastAPI · STT/TTS · контурные модели и локальные эмбеддинги · ООП, асинхронность, базы данных.</p>
+    </article>
+  </div> 
+</section>
+
+</main>
+
+<footer id="contacts" class="section">
+  <div class="container footer-inner">
+    <div class="brand">
+      <strong>Юрий</strong>
+      <span class="role">AI/ML-разработчик · GPT Engineer</span>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:pguyurock@yandex.ru">Почта</a>
+    </div>    
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
